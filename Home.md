@@ -81,7 +81,7 @@ console.log( R.slice(-8) );//Outputs:[1, 2, 3, 4, 5, 6, 7, 8]
 console.log( R.slice(-9) );//Outputs:[1, 2, 3, 4, 5, 6, 7, 8]
 ```
 
-5. Extracted objects refer to the same objects
+5. Extracted objects **refer to the same objects**
 ```javascript
 //An array with objects
 var R =[ {'Hello': 2}, {'How':4}, {'Are':6}, {'You':8}];
@@ -97,7 +97,7 @@ console.log(Reference[0]);//Outputs: {'Hello': 10}
 console.log(R[0]);        //Outputs: {'Hello': 10}
 ```
 
-6. Extracting values to a new array is a copy not a reference
+6. Extracting values to a new array is **a copy not a reference**
 ```javascript
 var R = [1,2,3,4,5,6,7,8];
 
