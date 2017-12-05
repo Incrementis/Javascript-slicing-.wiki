@@ -81,7 +81,7 @@ console.log( R.slice(-8) );//Outputs:[1, 2, 3, 4, 5, 6, 7, 8]
 console.log( R.slice(-9) );//Outputs:[1, 2, 3, 4, 5, 6, 7, 8]
 ```
 
-5. Extracting objects refer to the same objects
+5. Extracted objects refer to the same objects
 ```javascript
 //An array with objects
 var R =[ {'Hello': 2}, {'How':4}, {'Are':6}, {'You':8}];
