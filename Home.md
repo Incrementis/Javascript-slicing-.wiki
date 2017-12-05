@@ -8,7 +8,8 @@ STILL IN WORK!
 
 In Javascript there exists a method called [_**slice**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) which should enable the coder to select a sample of an array content.
 
-1. Extracting elements with **two positive arguments**
+### 1. Extracting elements with **two positive arguments**
+----------------------------------------------------------
 ```javascript
 var R = [1,2,3,4,5,6,7,8];
 
@@ -27,7 +28,8 @@ console.log( R.slice(6,7) );//Outputs:[7]
 console.log( R.slice(7,8) );//Outputs:[8]
 ```
 
-2. Extracting elments with **two negative arguments**
+### 2. Extracting elments with **two negative arguments**
+---------------------------------------------------------
 ```javascript
 var R = [1,2,3,4,5,6,7,8];
 
@@ -45,7 +47,8 @@ console.log( R.slice(-7,-6) );//Outputs:[2]
 console.log( R.slice(-8,-7) );//Outputs:[1]
 ```
 
-3. Extracting elments with **one positive argument**
+### 3. Extracting elments with **one positive argument**
+--------------------------------------------------------
 ```javascript
 var R = [1,2,3,4,5,6,7,8];
 
@@ -63,7 +66,8 @@ console.log( R.slice(0) );//Outputs:[1, 2, 3, 4, 5, 6, 7, 8]
 console.log( R.slice(8) );//Outputs:[]
 ```
 
-4. Extracting elments with **one negative argument**
+### 4. Extracting elments with **one negative argument**
+--------------------------------------------------------
 ```javascript
 var R = [1,2,3,4,5,6,7,8];
 
@@ -81,7 +85,8 @@ console.log( R.slice(-8) );//Outputs:[1, 2, 3, 4, 5, 6, 7, 8]
 console.log( R.slice(-9) );//Outputs:[1, 2, 3, 4, 5, 6, 7, 8]
 ```
 
-5. Extracted objects **refer to the same objects**
+### 5. Extracted objects **refer to the same objects**
+-------------------------------------------------------
 ```javascript
 //An array with objects
 var R =[ {'Hello': 2}, {'How':4}, {'Are':6}, {'You':8}];
@@ -97,7 +102,8 @@ console.log(Reference[0]);//Outputs: {'Hello': 10}
 console.log(R[0]);        //Outputs: {'Hello': 10}
 ```
 
-6. Extracting values to a new array is **a copy not a reference**
+### 6. Extracting values to a new array is **a copy not a reference**
+---------------------------------------------------------------------
 ```javascript
 var R = [1,2,3,4,5,6,7,8];
 
