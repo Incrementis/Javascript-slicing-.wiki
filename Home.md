@@ -8,6 +8,8 @@ STILL IN WORK!
 
 In Javascript there exists a method called [_**slice**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) which should enable the coder to select an area of an array content.
 
+The _**slice**_ method takes either one or two arguments to define in which interval a sample in an array should be taken.
+
 ### 1. Extracting elements with **two positive arguments**
 ----------------------------------------------------------
 ```javascript
