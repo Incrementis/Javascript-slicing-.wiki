@@ -6,7 +6,7 @@
 
 STILL IN WORK!
 
-In Javascript there exists a method called [_**slice**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) which should enable the coder to select a sample of an array content.
+In Javascript there exists a method called [_**slice**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) which should enable the coder to select an area of an array content.
 
 ### 1. Extracting elements with **two positive arguments**
 ----------------------------------------------------------
