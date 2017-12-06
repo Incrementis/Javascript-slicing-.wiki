@@ -12,6 +12,7 @@ The _**slice**_ method takes either one or two arguments to define in which inte
 
 ### 1. Extracting elements with **two positive arguments**
 ----------------------------------------------------------
+In this case the first argument is the beginning and the second defines the end of the chosen area.
 ```javascript
 var R = [1,2,3,4,5,6,7,8];
 
@@ -32,6 +33,7 @@ console.log( R.slice(7,8) );//Outputs:[8]
 
 ### 2. Extracting elments with **two negative arguments**
 ---------------------------------------------------------
+
 ```javascript
 var R = [1,2,3,4,5,6,7,8];
 
