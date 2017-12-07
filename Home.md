@@ -13,6 +13,7 @@ The _**slice**_ method takes either one or two arguments to define in which inte
 ### 1. Extracting elements with **two positive arguments**
 ----------------------------------------------------------
 In this case the first argument should be the beginning and the second should define the ending of the chosen area.
+Value _**0**_ as argument conforms the first value of the array which is sliced.
 The ending argument which indicates to a value in the array is not included in the resulting slice.
 
 ```javascript
@@ -36,6 +37,7 @@ console.log( R.slice(7,8) );//Outputs:[8]
 ### 2. Extracting elments with **two negative arguments**
 ---------------------------------------------------------
 The negative value _**-1**_ seems the index value of the last element.
+Value _**0**_ as argument conforms the first value of the array which is sliced.
 The ending argument which indicates to a value in the array is not included in the resulting slice.
 
 ```javascript
@@ -78,6 +80,7 @@ console.log( R.slice(8) );//Outputs:[]
 
 ### 4. Extracting elments with **one negative argument**
 --------------------------------------------------------
+If the ending is not defined, which is the case here, then its default value will be the length of the array.
 
 ```javascript
 var R = [1,2,3,4,5,6,7,8];
@@ -128,5 +131,17 @@ console.log(aCopy[0]);//Outputs: 42
 console.log(R[6]);    //Outputs: 7 
 ```
 
+## Content
+The user interaction part, after chosing some inputs, could look like the content as seen below by starting "**index.html**" in a web browser.
 
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-slicing-/blob/master/wiki_images/Figure1.png)
 
+* The whole cake symbolizes the array which will be sliced
+* The left drop list symbolizes the beginning
+* The left drop list symbolizes the ending
+* 🅱️ utton "_SLICE_" slices the cake and distributes them on to the plates
+* Also the sliced slices will be visibly brightend 
+
+The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
+
+The "**PaintNet**" folder contains a .pdn file which can be opened and altered with PaintNET for simple picture editing.
