@@ -144,6 +144,10 @@ The user interaction part, after chosing some inputs, could look like the conten
 * 🅱️ utton "_SLICE_" slices the cake and distributes them on to the plates
 * Also the sliced slices will be visibly brightend 
 
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-slicing-/blob/master/wiki_images/Figure2.png)
+
+The numbers in the second picture above show the position of the cake slices in the array.
+
 The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
 
 The "**PaintNet**" folder contains a .pdn file which can be opened and altered with PaintNET for simple picture editing.
