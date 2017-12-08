@@ -4,7 +4,6 @@
 
 ***
 
-STILL IN WORK!
 
 In Javascript there exists a method called [_**slice**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) which should enable the coder to select an area of an array content.
 
@@ -101,6 +100,7 @@ console.log( R.slice(-9) );//Outputs:[1, 2, 3, 4, 5, 6, 7, 8]
 
 ### 5. Extracted objects **refer to the same objects**
 -------------------------------------------------------
+Objects in an array should be the same after the array is sliced. That should mean, that the changes should be global.
 ```javascript
 //An array with objects
 var R =[ {'Hello': 2}, {'How':4}, {'Are':6}, {'You':8}];
@@ -118,6 +118,8 @@ console.log(R[0]);        //Outputs: {'Hello': 10}
 
 ### 6. Extracting values to a new array is **a copy not a reference**
 ---------------------------------------------------------------------
+In this case the elements of an array are not the same as the sliced result.
+
 ```javascript
 var R = [1,2,3,4,5,6,7,8];
 
