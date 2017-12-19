@@ -140,7 +140,7 @@ The user interaction part, after chosing some inputs, could look like the conten
 
 * The whole cake symbolizes the array which will be sliced
 * The left drop list symbolizes the beginning
-* The left drop list symbolizes the ending
+* The right drop list could symbolize the ending if so wished
 * 🅱️ utton "_SLICE_" slices the cake and distributes them on to the plates
 * Also the sliced slices will be visibly brightend 
 
